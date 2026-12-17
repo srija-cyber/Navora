@@ -1,0 +1,34 @@
+main { text-align: center; padding: 2rem; }
+h1 { font-size: clamp(3.5rem, 10vw, 6rem); letter-spacing: -.065em; line-height: 1; margin: 1rem 0; }
+p { color: #48645e; margin: 0 0 2rem; }
+[role=status] {
+  width: fit-content;
+  margin: auto;
+  padding: .55rem 1rem;
+  background: white;
+  border: 1px solid #dde6e0;
+  border-radius: 2rem;
+  font-size: .9rem;
+  font-weight: 600;
+}
+[role=status]::before {
+  content: '';
+  display: inline-block;
+  margin-right: .6rem;
+  width: .6rem;
+  height: .6rem;
+  border-radius: 50%;
+  background: #db9610;
+}
+.ready::before { background: #139763; }
+.failed::before { background: #d44232; }
+button {
+  margin-top: 1rem;
+  background: #15584e;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+  padding: .5rem 1rem;
+  border: none;
+  border-radius: .6rem;
+}
